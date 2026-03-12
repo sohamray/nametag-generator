@@ -7,10 +7,20 @@ Simple script to generate nametags by overlaying names onto an image template us
 - Python 3.8+
 - Install dependencies:
 
+For newer MacOS versions you can install libraqm with homebrew
+as long as you have up to date Xcode Tools
+
 ```bash
+brew install libraqm
 pip install -r requirements.txt
 ```
 
+For older MacOS version you can use ports to install libraqm
+https://www.macports.org/install.php
+
+```bash
+sudo port install libraqm
+```
 
 ## Usage
 
